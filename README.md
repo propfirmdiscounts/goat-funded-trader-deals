@@ -47,7 +47,7 @@ Total deals tracked: **54**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-11-27 | Goat Funded Trader: 45% Off Every Account At Checkout (code CSV) | 45% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-45-off-all-accounts/) |
-| 2026-11-23 | Goat Funded Trader: 55% Off Selected Plans to Nov 29 (code CSV) | 55% off | 2026-11-29 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-black-friday-55-off/) |
+| 2026-11-23 | Goat Funded Trader: 55% Off Selected Plans to Nov 29 (code CSV) | 55% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-black-friday-55-off/) |
 | 2026-11-16 | Goat Funded Trader: 50% Off Selected Plans, 7 Days (code CSV) | 50% off | 2026-11-23 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-early-black-friday-50-off/) |
 | 2026-11-02 | Goat Funded Trader: 40% off plus a second account free (code CSV) | 40% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-40-off-buy-one-get-one-free/) |
 | 2026-10-27 | Goat Funded Trader: 8% Off Kalshi-Based Prediction Evaluations (code CSV) | 8% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-prediction-markets-8-off-launch/) |
