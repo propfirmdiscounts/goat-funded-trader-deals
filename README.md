@@ -1,32 +1,33 @@
 # Goat Funded Trader Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Goat Funded Trader discount code is CSV — 45% OFF, which can be applied on the checkout page anytime. The newest is "45% Off Every Account At Checkout (code CSV)".
+As of December 2026, the verified Goat Funded Trader discount code is CSV — 50% OFF, which can be applied on the checkout page anytime. The newest is "All Accounts at 50% Off This Cyber Monday (code CSV)".
 
 - Code: CSV
-- Discount: 45% off (what the code takes off the firm's newest deal; it applies to every Goat Funded Trader deal, whatever form that deal is stated in)
+- Discount: 50% off (what the code takes off the firm's newest deal; it applies to every Goat Funded Trader deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-27
-- Trustpilot: [2/5 (4385 reviews)](https://www.trustpilot.com/review/goatfundedtrader.com)
+- Last deal published: 2026-11-30
+- Trustpilot: [2/5 (4399 reviews)](https://www.trustpilot.com/review/goatfundedtrader.com)
 - GitHub repository: [Goat Funded Trader Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/goat-funded-trader-deals)
 - Activate: [Activate Goat Funded Trader Discount Code](https://propfirmdiscount.com/go/goatfunded)
 - Firm page: [Goat Funded Trader Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/goat-funded-trader/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Goat Funded Trader API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Goat Funded Trader deal: 45% Off Every Account At Checkout (code CSV)
+## Latest Goat Funded Trader deal: All Accounts at 50% Off This Cyber Monday (code CSV)
 
-- Published: 2026-11-27
-- Offer ends: Limited time
-- Offer: 45% off
-- Scope: All Accounts - No Account Restriction Stated In The Source
+- Published: 2026-11-30
+- Offer ends: 2026-12-01
+- Offer: 50% off
+- Event: Cyber Monday
+- Scope: All Accounts
 - Code: CSV
-- Deal page: [Goat Funded Trader Deal Page](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-45-off-all-accounts/)
+- Deal page: [Goat Funded Trader Deal Page](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-cyber-monday-50-off-all-accounts/)
 
 ## Goat Funded Trader Discount Code & Deals History FAQ
 
 **What is the Goat Funded Trader discount code?**
 
-CSV. It is verified by PropFirmDiscount.com and takes 45% off Goat Funded Trader challenges and accounts.
+CSV. It is verified by PropFirmDiscount.com and takes 50% off Goat Funded Trader challenges and accounts.
 
 **Does the Goat Funded Trader discount code expire?**
 
@@ -34,18 +35,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Goat Funded Trader deal?**
 
-**45% Off Every Account At Checkout (code CSV)** — published 2026-11-27. Offer ends: Limited time. The offer is 45% off.
+**All Accounts at 50% Off This Cyber Monday (code CSV)** — published 2026-11-30. Offer ends: 2026-12-01. The offer is 50% off.
 
 ---
 
 ## Goat Funded Trader Deals History
 
-Total deals tracked: **54**
+Total deals tracked: **55**
 
-### 2026 (34 deals)
+### 2026 (35 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-30 | Goat Funded Trader: All Accounts at 50% Off This Cyber Monday (code CSV) | 50% off | 2026-12-01 | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-cyber-monday-50-off-all-accounts/) |
 | 2026-11-27 | Goat Funded Trader: 45% Off Every Account At Checkout (code CSV) | 45% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-45-off-all-accounts/) |
 | 2026-11-23 | Goat Funded Trader: 55% Off Selected Plans to Nov 29 (code CSV) | 55% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-black-friday-55-off/) |
 | 2026-11-16 | Goat Funded Trader: 50% Off Selected Plans, 7 Days (code CSV) | 50% off | 2026-11-23 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-early-black-friday-50-off/) |
