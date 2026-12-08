@@ -1,5 +1,49 @@
 [
   {
+    "deal_id": 13643,
+    "title": "50% Off Every Instant Account, No Evaluation (code CSV)",
+    "offer_type": "coupon",
+    "discount_value": "50%",
+    "scope": [
+      "All Instant Accounts"
+    ],
+    "date_published": "2026-12-07",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-07",
+    "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-instant-accounts/",
+    "prop_firm": "Goat Funded Trader",
+    "prop_firm_slug": "goat-funded-trader",
+    "standing_code": "CSV",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/goatfunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/goat-funded-trader/",
+    "code": "CSV",
+    "code_state": "standing"
+  },
+  {
+    "deal_id": 13641,
+    "title": "45% Off Every Evaluation: 2-Step and 1-Step (code CSV)",
+    "offer_type": "coupon",
+    "discount_value": "45%",
+    "scope": [
+      "All Evaluation Accounts (2-Step And 1-Step)"
+    ],
+    "date_published": "2026-12-07",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-07",
+    "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-45-off-evaluations/",
+    "prop_firm": "Goat Funded Trader",
+    "prop_firm_slug": "goat-funded-trader",
+    "standing_code": "CSV",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/goatfunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/goat-funded-trader/",
+    "code": "CSV",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13534,
     "title": "All Accounts at 50% Off This Cyber Monday (code CSV)",
     "offer_type": "coupon",
