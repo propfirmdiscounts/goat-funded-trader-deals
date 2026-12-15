@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 13847,
+    "title": "Christmas 50% Off Evaluation Challenges (code CSV)",
+    "offer_type": "coupon",
+    "discount_value": "50%",
+    "scope": [
+      "1-Step Challenge, 2-Step Challenge, Christmas"
+    ],
+    "date_published": "2026-12-14",
+    "date_exp": "2026-12-27",
+    "event": "Christmas",
+    "last_verified": "2026-12-14",
+    "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/",
+    "prop_firm": "Goat Funded Trader",
+    "prop_firm_slug": "goat-funded-trader",
+    "standing_code": "CSV",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/goatfunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/goat-funded-trader/",
+    "code": "CSV",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13643,
     "title": "50% Off Every Instant Account, No Evaluation (code CSV)",
     "offer_type": "coupon",
@@ -8,7 +30,7 @@
       "All Instant Accounts"
     ],
     "date_published": "2026-12-07",
-    "date_exp": "Limited time",
+    "date_exp": "Ended",
     "event": null,
     "last_verified": "2026-12-07",
     "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-instant-accounts/",
@@ -30,7 +52,7 @@
       "All Evaluation Accounts (2-Step And 1-Step)"
     ],
     "date_published": "2026-12-07",
-    "date_exp": "Limited time",
+    "date_exp": "Ended",
     "event": null,
     "last_verified": "2026-12-07",
     "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-45-off-evaluations/",
