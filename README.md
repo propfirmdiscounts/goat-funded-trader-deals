@@ -1,11 +1,11 @@
 # Goat Funded Trader Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Goat Funded Trader discount code is CSV — 50% OFF, which can be applied on the checkout page anytime. The newest is "Christmas 50% Off Evaluation Challenges (code CSV)".
+As of December 2026, the verified Goat Funded Trader discount code is CSV — 55% OFF, which can be applied on the checkout page anytime. The newest is "55% Off Instant Accounts for Christmas (code CSV)".
 
 - Code: CSV
-- Discount: 50% off (what the code takes off the firm's newest deal; it applies to every Goat Funded Trader deal, whatever form that deal is stated in)
+- Discount: 55% off (what the code takes off the firm's newest deal; it applies to every Goat Funded Trader deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-14
+- Last deal published: 2026-12-15
 - Trustpilot: [2/5 (4428 reviews)](https://www.trustpilot.com/review/goatfundedtrader.com)
 - GitHub repository: [Goat Funded Trader Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/goat-funded-trader-deals)
 - Activate: [Activate Goat Funded Trader Discount Code](https://propfirmdiscount.com/go/goatfunded)
@@ -13,21 +13,21 @@ As of December 2026, the verified Goat Funded Trader discount code is CSV — 50
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Goat Funded Trader API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Goat Funded Trader deal: Christmas 50% Off Evaluation Challenges (code CSV)
+## Latest Goat Funded Trader deal: 55% Off Instant Accounts for Christmas (code CSV)
 
-- Published: 2026-12-14
+- Published: 2026-12-15
 - Offer ends: 2026-12-27
-- Offer: 50% off
+- Offer: 55% off
 - Event: Christmas
-- Scope: 1-Step Challenge, 2-Step Challenge, Christmas
+- Scope: Instant Accounts, Christmas
 - Code: CSV
-- Deal page: [Goat Funded Trader Deal Page](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/)
+- Deal page: [Goat Funded Trader Deal Page](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-55-off-instant-accounts-christmas/)
 
 ## Goat Funded Trader Discount Code & Deals History FAQ
 
 **What is the Goat Funded Trader discount code?**
 
-CSV. It is verified by PropFirmDiscount.com and takes 50% off Goat Funded Trader challenges and accounts.
+CSV. It is verified by PropFirmDiscount.com and takes 55% off Goat Funded Trader challenges and accounts.
 
 **Does the Goat Funded Trader discount code expire?**
 
@@ -35,18 +35,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Goat Funded Trader deal?**
 
-**Christmas 50% Off Evaluation Challenges (code CSV)** — published 2026-12-14. Offer ends: 2026-12-27. The offer is 50% off.
+**55% Off Instant Accounts for Christmas (code CSV)** — published 2026-12-15. Offer ends: 2026-12-27. The offer is 55% off.
 
 ---
 
 ## Goat Funded Trader Deals History
 
-Total deals tracked: **58**
+Total deals tracked: **59**
 
-### 2026 (38 deals)
+### 2026 (39 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-15 | Goat Funded Trader: 55% Off Instant Accounts for Christmas (code CSV) | 55% off | 2026-12-27 | Christmas | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-55-off-instant-accounts-christmas/) |
 | 2026-12-14 | Goat Funded Trader: Christmas 50% Off Evaluation Challenges (code CSV) | 50% off | 2026-12-27 | Christmas | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/) |
 | 2026-12-07 | Goat Funded Trader: 50% Off Every Instant Account, No Evaluation (code CSV) | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-instant-accounts/) |
 | 2026-12-07 | Goat Funded Trader: 45% Off Every Evaluation: 2-Step and 1-Step (code CSV) | 45% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-45-off-evaluations/) |
