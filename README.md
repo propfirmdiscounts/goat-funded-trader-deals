@@ -2,6 +2,10 @@
 
 As of December 2026, the verified Goat Funded Trader discount code is CSV — 55% OFF, which can be applied on the checkout page anytime. The newest is "55% Off Instant Accounts for Christmas (code CSV)".
 
+> Four markets meet in this Goat Funded Trader profile: company information, contact details and trader reviews accompany regular challenge fees by market, account type and size. GOAT one-step and two-step evaluations, a Premium two-step route and Instant Daily, Instant GOAT and Instant Hero accounts serve Forex/CFD traders, with futures, perpetuals and predictions routes also listed, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Goat Funded Trader deals page.
+>
+> — Goat Funded Trader, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/goatfundedtrader.com)
+
 - Code: CSV
 - Discount: 55% off (what the code takes off the firm's newest deal; it applies to every Goat Funded Trader deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
