@@ -9,8 +9,8 @@ As of December 2026, the verified Goat Funded Trader discount code is CSV — 55
 - Code: CSV
 - Discount: 55% off (what the code takes off the firm's newest deal; it applies to every Goat Funded Trader deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-15
-- Trustpilot: [2/5 (4420 reviews)](https://www.trustpilot.com/review/goatfundedtrader.com)
+- Last deal published: 2026-12-21
+- Trustpilot: [2/5 (4423 reviews)](https://www.trustpilot.com/review/goatfundedtrader.com)
 - GitHub repository: [Goat Funded Trader Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/goat-funded-trader-deals)
 - Activate: [Activate Goat Funded Trader Discount Code](https://propfirmdiscount.com/go/goatfunded)
 - Firm page: [Goat Funded Trader Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/goat-funded-trader/)
