@@ -1,13 +1,13 @@
 # Goat Funded Trader Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Goat Funded Trader discount code is CSV — 55% OFF, which can be applied on the checkout page anytime. The newest is "Wrapped All 4 Accounts for $49 (code CSV)".
+As of December 2026, the verified Goat Funded Trader discount code is CSV — 35% OFF, which can be applied on the checkout page anytime. The newest is "Wrapped All 4 Accounts for $49 (code CSV)".
 
 > Four markets meet in this Goat Funded Trader profile: company information, contact details and trader reviews accompany regular challenge fees by market, account type and size. GOAT one-step and two-step evaluations, a Premium two-step route and Instant Daily, Instant GOAT and Instant Hero accounts serve Forex/CFD traders, with futures, perpetuals and predictions routes also listed, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Goat Funded Trader deals page.
 >
 > — Goat Funded Trader, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/goatfundedtrader.com)
 
 - Code: CSV
-- Discount: 55% off (what the code takes off the firm's newest deal; it applies to every Goat Funded Trader deal, whatever form that deal is stated in)
+- Discount: 35% off (what the code takes off the firm's newest deal; it applies to every Goat Funded Trader deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-23
 - Trustpilot: [2/5 (4425 reviews)](https://www.trustpilot.com/review/goatfundedtrader.com)
@@ -30,7 +30,7 @@ As of December 2026, the verified Goat Funded Trader discount code is CSV — 55
 
 **What is the Goat Funded Trader discount code?**
 
-CSV. It is verified by PropFirmDiscount.com and takes 55% off Goat Funded Trader challenges and accounts.
+CSV. It is verified by PropFirmDiscount.com and takes 35% off Goat Funded Trader challenges and accounts.
 
 **Does the Goat Funded Trader discount code expire?**
 
@@ -51,8 +51,8 @@ Total deals tracked: **62**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-23 | Goat Funded Trader: Wrapped All 4 Accounts for $49 (code CSV) | All 4 Accounts $49 | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-wrapped-all-4-accounts-49/) |
-| 2026-12-21 | Goat Funded Trader: New Year Evaluations 50% Off (code CSV) | 50% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/) |
-| 2026-12-21 | Goat Funded Trader: New Year Instant Accounts 55% Off (code CSV) | 55% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/) |
+| 2026-12-21 | Goat Funded Trader: New Year Evaluations 50% Off (code CSV) | 50% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/) |
+| 2026-12-21 | Goat Funded Trader: New Year Instant Accounts 55% Off (code CSV) | 55% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/) |
 | 2026-12-15 | Goat Funded Trader: 55% Off Instant Accounts for Christmas (code CSV) | 55% off | 2026-12-27 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-55-off-instant-accounts-christmas/) |
 | 2026-12-14 | Goat Funded Trader: Christmas 50% Off Evaluation Challenges (code CSV) | 50% off | 2026-12-27 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/) |
 | 2026-12-07 | Goat Funded Trader: 50% Off Every Instant Account, No Evaluation (code CSV) | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-instant-accounts/) |
