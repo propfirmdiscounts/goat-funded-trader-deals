@@ -20,7 +20,7 @@ As of December 2026, the verified Goat Funded Trader discount code is CSV — 35
 ## Latest Goat Funded Trader deal: Wrapped All 4 Accounts for $49 (code CSV)
 
 - Published: 2026-12-23
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: All 4 Accounts $49
 - Scope: Trader, Perps, Predictions And Futures Routes, One Purchase Per Trader
 - Code: CSV
@@ -38,7 +38,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Goat Funded Trader deal?**
 
-**Wrapped All 4 Accounts for $49 (code CSV)** — published 2026-12-23. Offer ends: Limited time. The offer is All 4 Accounts $49.
+**Wrapped All 4 Accounts for $49 (code CSV)** — published 2026-12-23. Offer ends: Ended. The offer is All 4 Accounts $49.
 
 ---
 
@@ -50,7 +50,7 @@ Total deals tracked: **62**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-23 | Goat Funded Trader: Wrapped All 4 Accounts for $49 (code CSV) | All 4 Accounts $49 | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-wrapped-all-4-accounts-49/) |
+| 2026-12-23 | Goat Funded Trader: Wrapped All 4 Accounts for $49 (code CSV) | All 4 Accounts $49 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-wrapped-all-4-accounts-49/) |
 | 2026-12-21 | Goat Funded Trader: New Year Evaluations 50% Off (code CSV) | 50% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/) |
 | 2026-12-21 | Goat Funded Trader: New Year Instant Accounts 55% Off (code CSV) | 55% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/) |
 | 2026-12-15 | Goat Funded Trader: 55% Off Instant Accounts for Christmas (code CSV) | 55% off | 2026-12-27 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-55-off-instant-accounts-christmas/) |
