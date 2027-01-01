@@ -1,6 +1,6 @@
 # Goat Funded Trader Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Goat Funded Trader discount code is CSV — 35% OFF, which can be applied on the checkout page anytime. The newest is "Wrapped All 4 Accounts for $49 (code CSV)".
+As of January 2027, the verified Goat Funded Trader discount code is CSV — 35% OFF, which can be applied on the checkout page anytime. The newest is "Wrapped All 4 Accounts for $49 (code CSV)".
 
 > Four markets meet in this Goat Funded Trader profile: company information, contact details and trader reviews accompany regular challenge fees by market, account type and size. GOAT one-step and two-step evaluations, a Premium two-step route and Instant Daily, Instant GOAT and Instant Hero accounts serve Forex/CFD traders, with futures, perpetuals and predictions routes also listed, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Goat Funded Trader deals page.
 >
